@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>TokoKu - Ecommerce Sederhana</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>TokoKu</h1>
+        <input id="search" placeholder="Cari produk...">
+        <button onclick="toggleCart()">Keranjang (<span id="cart-count">0</span>)</button>
+    </header>
+
+    <section id="products"></section>
+
+    <div id="cart">
+        <h2>Keranjang Belanja</h2>
+        <div id="cart-items"></div>
+        <h3>Total: <span id="cart-total">Rp0</span></h3>
+        <button onclick="checkout()">Checkout</button>
+        <button onclick="clearCart()">Kosongkan</button>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
